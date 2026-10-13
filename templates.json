@@ -1,0 +1,48 @@
+{
+  "Default": {
+    "font_family": "Times New Roman",
+    "font_size": 12,
+    "margin_top": 3.0,
+    "margin_bottom": 3.0,
+    "margin_left": 4.0,
+    "margin_right": 3.0,
+    "paragraph_align": "Justify",
+    "page_size": "A4",
+    "page_orient": "Portrait",
+    "heading1": {
+      "font": "Times New Roman",
+      "size": 14,
+      "bold": true,
+      "align": "Tengah"
+    },
+    "heading2": {
+      "font": "Times New Roman",
+      "size": 12,
+      "bold": true,
+      "align": "Kiri"
+    }
+  },
+  "test": {
+    "font_family": "Calibri",
+    "font_size": 11,
+    "margin_top": 3.0,
+    "margin_bottom": 3.0,
+    "margin_left": 4.0,
+    "margin_right": 3.0,
+    "paragraph_align": "Justify",
+    "page_size": "A4",
+    "page_orient": "Portrait",
+    "heading1": {
+      "font": "Calibri",
+      "size": 13,
+      "bold": true,
+      "align": "Tengah"
+    },
+    "heading2": {
+      "font": "Calibri",
+      "size": 12,
+      "bold": true,
+      "align": "Kiri"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# Android / Gradle
+.gradle/
+.idea/
+local.properties
+**/build/
+.kotlin/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.streamlit/
+
+# Secrets and signing material
+*.jks
+*.keystore
+*.p12
+*.pem
+PASSWORD.txt
+
+# Personal or generated documents
+*.docx
+struktur*.txt
+
+# Generated/release binaries
+release/*.apk
+*.apk
+*.aab
+
+# Windows metadata
+desktop.ini
+Thumbs.db
+
+# Large model files; distribute separately or use Git LFS
+weights/*.pth
+app/src/main/assets/*.onnx

@@ -1,0 +1,16 @@
+# Dependency pihak ketiga yang digunakan oleh app/build.gradle.kts
+# (padanan requirements.txt, khusus untuk VERSI ANDROID)
+# Untuk versi Streamlit (app.py), lihat requirements.txt terpisah.
+
+androidx.activity:activity-ktx
+androidx.appcompat:appcompat
+androidx.constraintlayout:constraintlayout
+androidx.core:core-ktx
+com.google.android.material:material
+com.microsoft.onnxruntime:onnxruntime-android:1.26.0
+com.google.mlkit:text-recognition:16.0.1
+
+# Dependency testing (bawaan Android Studio, dari libs.versions.toml)
+junit
+androidx.test.ext:junit
+androidx.test.espresso:espresso-core
